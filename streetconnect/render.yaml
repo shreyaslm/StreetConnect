@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: streetconnect
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.mjs
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /tmp/streetconnect-data

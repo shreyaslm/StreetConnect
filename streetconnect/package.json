@@ -1,0 +1,14 @@
+{
+  "name": "streetconnect",
+  "version": "2.0.0",
+  "description": "Full-stack multi-user StreetConnect platform connecting Customers, Street Vendors, and Municipality",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
